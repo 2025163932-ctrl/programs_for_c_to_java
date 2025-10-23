@@ -39,7 +39,7 @@
         
         let sub= s1 - s2;
 
-        document.getElementById ('result').textContent = sub;
+        document.getElementById ('sub').textContent = sub;
     }
 
 </script>
@@ -56,7 +56,7 @@
         let T1= parseFloat (document.getElementById ('T1').value);
         let T2= parseFloat (document.getElementById ('T2').value);
         
-        let product= T1 + T2;
+        let product= T1 * T2;
 
         document.getElementById ('product').textContent = product;
     }
@@ -67,15 +67,15 @@
 <h2>Divide Two Numbers</h2>
 <input type="number" id="d1" placeholder="Enter first number">
 <input type="number" id="d2" placeholder="Enter second number">
-<button onclick="calculateMult()"> Calculate Product </button>
-<p> Product: <span id="answer"></span></p>
+<button onclick="calculatediv()"> Calculate Product </button>
+<p> division: <span id="answer"></span></p>
 
 <script>
-    function calculateMult() {
+    function calculatediv() {
         let d1= parseFloat (document.getElementById ('d1').value);
         let d2= parseFloat (document.getElementById ('d2').value);
         
-        let answer= d1 + d2;
+        let answer= d1 / d2;
 
         document.getElementById ('answer').textContent = answer;
     }
